@@ -1,0 +1,183 @@
+
+.student-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f1f5f9;
+  font-family: Arial, sans-serif;
+}
+
+.student-sidebar {
+  width: 245px;
+  background: #172554;
+  color: white;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.student-brand {
+  font-size: 26px;
+  margin: 0 0 45px;
+  color: white;
+}
+
+.sidebar-label {
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.student-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.student-nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.student-nav a:hover,
+.student-nav a.active {
+  background: #3730a3;
+  color: white;
+}
+
+.student-logout {
+  margin-top: auto;
+  padding: 12px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.student-main {
+  flex: 1;
+  padding: 35px;
+  min-width: 0;
+}
+
+.student-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.student-header h1 {
+  color: #172554;
+  margin: 0;
+}
+
+.student-header p {
+  color: #64748b;
+}
+
+.student-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #4f46e5;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.student-welcome {
+  margin-top: 30px;
+  padding: 35px;
+  border-radius: 15px;
+  background: linear-gradient(120deg, #4338ca, #6366f1);
+  color: white;
+}
+
+.student-welcome h2 {
+  margin-top: 0;
+  font-size: 25px;
+}
+
+.student-welcome p {
+  line-height: 1.6;
+  max-width: 550px;
+}
+
+.student-section-title {
+  color: #172554;
+  margin-top: 35px;
+}
+
+.student-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-top: 20px;
+}
+
+.student-card {
+  background: white;
+  padding: 25px;
+  border-radius: 13px;
+  text-decoration: none;
+  color: #1e293b;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.09);
+}
+
+.student-card-icon {
+  font-size: 30px;
+}
+
+.student-card h3 {
+  margin-bottom: 10px;
+}
+
+.student-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.student-card span {
+  display: inline-block;
+  margin-top: 12px;
+  color: #4f46e5;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .student-layout {
+    flex-direction: column;
+  }
+
+  .student-sidebar {
+    width: 100%;
+  }
+
+  .student-brand {
+    margin-bottom: 20px;
+  }
+
+  .student-logout {
+    margin-top: 20px;
+  }
+
+  .student-main {
+    padding: 20px;
+  }
+}

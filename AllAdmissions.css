@@ -1,0 +1,178 @@
+
+.admissions-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f1f5f9;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.admissions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 15px;
+}
+
+.admissions-header h1 {
+  color: #172554;
+  margin: 0;
+}
+
+.admissions-header p {
+  color: #64748b;
+}
+
+.admissions-back {
+  padding: 11px 18px;
+  background: #172554;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.admissions-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.admissions-table-container {
+  background: white;
+  border-radius: 13px;
+  padding: 18px;
+  overflow-x: auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.admissions-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+.admissions-table th {
+  background: #172554;
+  color: white;
+  padding: 15px 12px;
+  text-align: left;
+  font-size: 13px;
+}
+
+.admissions-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #334155;
+  font-size: 13px;
+}
+
+.admissions-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.student-name {
+  font-weight: bold;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.status-badge.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.approved {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.assignment-input {
+  width: 95px;
+  padding: 9px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.assignment-input:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+
+.assignment-input:disabled {
+  background: #f1f5f9;
+  cursor: not-allowed;
+}
+
+.admission-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.admission-actions button {
+  padding: 8px 10px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.approve-btn {
+  background: #16a34a;
+}
+
+.reject-btn {
+  background: #dc2626;
+}
+
+.assign-btn {
+  background: #4f46e5;
+}
+
+.admission-actions button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.details-btn {
+  display: inline-block;
+  padding: 8px 11px;
+  background: #e0e7ff;
+  color: #3730a3;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.empty-admissions {
+  text-align: center;
+  padding: 30px !important;
+  color: #64748b !important;
+}
+
+@media (max-width: 700px) {
+  .admissions-page {
+    padding: 18px;
+  }
+
+  .admissions-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

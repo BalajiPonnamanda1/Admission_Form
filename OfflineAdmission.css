@@ -1,0 +1,147 @@
+
+.offline-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f1f5f9;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.offline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.offline-header h1 {
+  color: #172554;
+  margin: 0;
+}
+
+.offline-header p {
+  color: #64748b;
+}
+
+.offline-back-btn {
+  background: #172554;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.offline-form {
+  max-width: 1000px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+.offline-section {
+  padding-bottom: 25px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.offline-section h2 {
+  color: #172554;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.offline-section p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.offline-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.offline-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.offline-field label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.offline-field input,
+.offline-field select,
+.offline-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: white;
+}
+
+.offline-field input:focus,
+.offline-field select:focus,
+.offline-field textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.1);
+}
+
+.offline-field textarea {
+  resize: vertical;
+}
+
+.offline-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.offline-form-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.offline-submit-btn {
+  background: linear-gradient(135deg, #4338ca, #6366f1);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 25px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.offline-submit-btn:hover,
+.offline-back-btn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 700px) {
+  .offline-page {
+    padding: 18px;
+  }
+
+  .offline-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .offline-form {
+    padding: 20px;
+  }
+
+  .offline-grid {
+    grid-template-columns: 1fr;
+  }
+}
